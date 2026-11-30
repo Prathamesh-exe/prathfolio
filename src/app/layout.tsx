@@ -1,5 +1,6 @@
 import "@/styles/globals.css"
 
+import { GoogleAnalytics } from "@next/third-parties/google"
 import type { Metadata, Viewport } from "next"
 import Script from "next/script"
 import { NuqsAdapter } from "nuqs/adapters/next/app"
@@ -7,7 +8,7 @@ import type { WebSite, WithContext } from "schema-dts"
 
 import { DuckFollower } from "@/components/duck-follower"
 import { Providers } from "@/components/providers"
-import { META_THEME_COLORS, SITE_INFO } from "@/config/site"
+import { GA_MEASUREMENT_ID, META_THEME_COLORS, SITE_INFO } from "@/config/site"
 import { USER } from "@/features/portfolio/data/user"
 import { fontMono, fontPixelSquare, fontSans } from "@/lib/fonts"
 import { cn } from "@/lib/utils"
@@ -134,6 +135,10 @@ export default function RootLayout({
             <DuckFollower />
           </NuqsAdapter>
         </Providers>
+
+        {process.env.NODE_ENV === "production" && (
+          <GoogleAnalytics gaId={GA_MEASUREMENT_ID} />
+        )}
       </body>
     </html>
   )

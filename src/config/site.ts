@@ -14,6 +14,8 @@ export const META_THEME_COLORS = {
   dark: "#09090b",
 }
 
+export const GA_MEASUREMENT_ID = "G-KD66936BDC"
+
 export const MAIN_NAV: NavItem[] = [
   {
     title: "Portfolio",
