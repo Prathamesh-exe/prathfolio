@@ -25,15 +25,15 @@ export function ContactMe() {
       <PanelContent>
         <div className="space-y-4">
           <div className="group flex items-start gap-3">
-            <Mail className="mt-1 size-5 shrink-0 text-muted-foreground" />
+            <Mail className="mt-1 size-5 shrink-0 text-foreground" />
             <div className="flex flex-1 flex-col gap-1">
-              <span className="text-sm font-medium text-muted-foreground">
+              <span className="font-mono text-[10px] font-bold tracking-wider text-muted-foreground uppercase">
                 Email
               </span>
               <a
                 href={`mailto:${email}`}
                 onClick={handleEmailClick}
-                className="font-mono text-sm text-foreground underline decoration-muted-foreground underline-offset-4 transition-colors hover:text-primary hover:decoration-primary"
+                className="font-mono text-sm font-semibold text-foreground underline decoration-2 underline-offset-4 transition-colors hover:bg-primary"
               >
                 {email}
               </a>
@@ -50,12 +50,12 @@ export function ContactMe() {
           </div>
 
           <div className="flex items-start gap-3">
-            <MapPin className="mt-1 size-5 shrink-0 text-muted-foreground" />
+            <MapPin className="mt-1 size-5 shrink-0 text-foreground" />
             <div className="flex flex-col gap-1">
-              <span className="text-sm font-medium text-muted-foreground">
+              <span className="font-mono text-[10px] font-bold tracking-wider text-muted-foreground uppercase">
                 Location
               </span>
-              <span className="font-mono text-sm text-foreground">
+              <span className="font-mono text-sm font-semibold text-foreground">
                 {USER.address}
               </span>
             </div>

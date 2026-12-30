@@ -62,20 +62,20 @@ export function ContactForm() {
       {/* Contact Info */}
       <div className="space-y-6">
         <div>
-          <h2 className="mb-4 text-2xl font-semibold tracking-tight">
+          <h2 className="mb-4 font-mono text-2xl font-black tracking-tight uppercase">
             Get in Touch
           </h2>
           <p className="font-mono text-sm text-muted-foreground">
-            Feel free to reach out for collaborations, questions, or just to say
-            hi!
+            Open to AI engineering roles, agent builds, and technical
+            collaborations. Tell me what you&apos;re working on.
           </p>
         </div>
 
         <div className="space-y-4">
           <div className="flex items-start gap-3">
-            <Mail className="mt-1 size-5 shrink-0 text-muted-foreground" />
+            <Mail className="mt-1 size-5 shrink-0 text-foreground" />
             <div className="flex flex-col gap-1">
-              <span className="text-sm font-medium text-muted-foreground">
+              <span className="font-mono text-[10px] font-bold tracking-wider text-muted-foreground uppercase">
                 Email
               </span>
               <a
@@ -88,9 +88,9 @@ export function ContactForm() {
           </div>
 
           <div className="flex items-start gap-3">
-            <MapPin className="mt-1 size-5 shrink-0 text-muted-foreground" />
+            <MapPin className="mt-1 size-5 shrink-0 text-foreground" />
             <div className="flex flex-col gap-1">
-              <span className="text-sm font-medium text-muted-foreground">
+              <span className="font-mono text-[10px] font-bold tracking-wider text-muted-foreground uppercase">
                 Location
               </span>
               <span className="font-mono text-sm text-foreground">
@@ -106,7 +106,7 @@ export function ContactForm() {
         <div>
           <label
             htmlFor="name"
-            className="mb-2 block text-sm font-medium text-foreground"
+            className="mb-2 block font-mono text-xs font-bold tracking-wider text-foreground uppercase"
           >
             Name
           </label>
@@ -117,7 +117,7 @@ export function ContactForm() {
             value={formData.name}
             onChange={handleChange}
             required
-            className="w-full rounded-md border border-edge bg-background px-3 py-2 font-mono text-sm text-foreground transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"
+            className="w-full border-2 border-foreground bg-card px-3 py-2 font-mono text-sm text-foreground shadow-[3px_3px_0_0_var(--shadow-ink)] transition-[background-color,box-shadow,translate] placeholder:text-muted-foreground focus:-translate-x-px focus:-translate-y-px focus:shadow-[4px_4px_0_0_var(--shadow-ink)] focus:outline-none"
             placeholder="Your name"
           />
         </div>
@@ -125,7 +125,7 @@ export function ContactForm() {
         <div>
           <label
             htmlFor="email"
-            className="mb-2 block text-sm font-medium text-foreground"
+            className="mb-2 block font-mono text-xs font-bold tracking-wider text-foreground uppercase"
           >
             Email
           </label>
@@ -136,7 +136,7 @@ export function ContactForm() {
             value={formData.email}
             onChange={handleChange}
             required
-            className="w-full rounded-md border border-edge bg-background px-3 py-2 font-mono text-sm text-foreground transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"
+            className="w-full border-2 border-foreground bg-card px-3 py-2 font-mono text-sm text-foreground shadow-[3px_3px_0_0_var(--shadow-ink)] transition-[background-color,box-shadow,translate] placeholder:text-muted-foreground focus:-translate-x-px focus:-translate-y-px focus:shadow-[4px_4px_0_0_var(--shadow-ink)] focus:outline-none"
             placeholder="your.email@example.com"
           />
         </div>
@@ -144,7 +144,7 @@ export function ContactForm() {
         <div>
           <label
             htmlFor="subject"
-            className="mb-2 block text-sm font-medium text-foreground"
+            className="mb-2 block font-mono text-xs font-bold tracking-wider text-foreground uppercase"
           >
             Subject
           </label>
@@ -155,7 +155,7 @@ export function ContactForm() {
             value={formData.subject}
             onChange={handleChange}
             required
-            className="w-full rounded-md border border-edge bg-background px-3 py-2 font-mono text-sm text-foreground transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"
+            className="w-full border-2 border-foreground bg-card px-3 py-2 font-mono text-sm text-foreground shadow-[3px_3px_0_0_var(--shadow-ink)] transition-[background-color,box-shadow,translate] placeholder:text-muted-foreground focus:-translate-x-px focus:-translate-y-px focus:shadow-[4px_4px_0_0_var(--shadow-ink)] focus:outline-none"
             placeholder="What's this about?"
           />
         </div>
@@ -163,7 +163,7 @@ export function ContactForm() {
         <div>
           <label
             htmlFor="message"
-            className="mb-2 block text-sm font-medium text-foreground"
+            className="mb-2 block font-mono text-xs font-bold tracking-wider text-foreground uppercase"
           >
             Message
           </label>
@@ -174,7 +174,7 @@ export function ContactForm() {
             onChange={handleChange}
             required
             rows={6}
-            className="w-full resize-none rounded-md border border-edge bg-background px-3 py-2 font-mono text-sm text-foreground transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"
+            className="w-full resize-none border-2 border-foreground bg-card px-3 py-2 font-mono text-sm text-foreground shadow-[3px_3px_0_0_var(--shadow-ink)] transition-[background-color,box-shadow,translate] placeholder:text-muted-foreground focus:-translate-x-px focus:-translate-y-px focus:shadow-[4px_4px_0_0_var(--shadow-ink)] focus:outline-none"
             placeholder="Your message..."
           />
         </div>
@@ -182,7 +182,7 @@ export function ContactForm() {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="inline-flex w-full items-center justify-center gap-2 rounded-md border border-edge bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:outline-none disabled:cursor-not-allowed disabled:opacity-50"
+          className="inline-flex w-full items-center justify-center gap-2 border-2 border-foreground bg-primary px-4 py-2 font-mono text-sm font-bold tracking-wider text-primary-foreground uppercase shadow-[3px_3px_0_0_var(--shadow-ink)] transition-[background-color,box-shadow,translate] hover:-translate-x-px hover:-translate-y-px hover:shadow-[4px_4px_0_0_var(--shadow-ink)] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none disabled:cursor-not-allowed disabled:opacity-50"
         >
           <Send className="size-4" />
           {isSubmitting ? "Sending..." : "Send Message"}

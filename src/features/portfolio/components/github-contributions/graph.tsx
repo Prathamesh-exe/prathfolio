@@ -29,7 +29,7 @@ export function GitHubContributionGraph({
 
   return (
     <ContributionGraph
-      className="mx-auto py-2"
+      className="mx-auto py-2 font-mono"
       data={contributions}
       blockSize={11}
       blockMargin={3}
@@ -59,7 +59,7 @@ export function GitHubContributionGraph({
         )}
       </ContributionGraphCalendar>
 
-      <ContributionGraphFooter className="px-2">
+      <ContributionGraphFooter className="px-2 text-xs">
         <div className="text-muted-foreground">
           <span className="font-medium text-foreground">
             {total.toLocaleString("en")}

@@ -18,12 +18,12 @@ function Prose({
       data-slot="prose"
       className={cn(
         "prose max-w-none prose-zinc dark:prose-invert",
-        "prose-headings:tracking-tight prose-headings:text-balance prose-h2:font-semibold",
-        "prose-a:font-medium prose-a:wrap-break-word prose-a:text-foreground prose-a:underline prose-a:underline-offset-4",
-        "prose-code:rounded-md prose-code:border prose-code:bg-muted/50 prose-code:px-[0.3rem] prose-code:py-[0.2rem] prose-code:text-sm prose-code:font-normal prose-code:before:content-none prose-code:after:content-none",
-        "prose-strong:font-medium",
-        "prose-hr:border-edge",
-        "prose-blockquote:border-s-border prose-blockquote:[&_p:first-of-type]:before:content-none prose-blockquote:[&_p:last-of-type]:after:content-none",
+        "prose-headings:font-mono prose-headings:font-bold prose-headings:tracking-tight prose-headings:text-balance prose-headings:uppercase",
+        "prose-a:font-semibold prose-a:wrap-break-word prose-a:text-foreground prose-a:underline prose-a:decoration-2 prose-a:underline-offset-4",
+        "prose-code:border prose-code:border-foreground/50 prose-code:bg-secondary prose-code:px-1 prose-code:py-0.5 prose-code:text-sm prose-code:font-medium prose-code:before:content-none prose-code:after:content-none",
+        "prose-strong:font-bold",
+        "prose-hr:border-2 prose-hr:border-edge",
+        "prose-blockquote:border-s-2 prose-blockquote:border-foreground prose-blockquote:[&_p:first-of-type]:before:content-none prose-blockquote:[&_p:last-of-type]:after:content-none",
         className
       )}
       {...props}
@@ -51,7 +51,7 @@ function Code({ className, ...props }: React.ComponentProps<"code">) {
       data-slot={isCodeBlock ? "code-block" : "code-inline"}
       className={cn(
         !isCodeBlock &&
-          "not-prose rounded-md border bg-muted/50 px-1.5 py-0.5 font-mono text-sm whitespace-pre-wrap",
+          "not-prose border border-foreground/50 bg-secondary px-1.5 py-0.5 font-mono text-sm whitespace-pre-wrap",
         className
       )}
       {...props}

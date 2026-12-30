@@ -33,23 +33,19 @@ export function ExperiencePositionItem({
         <CollapsibleTrigger
           className={cn(
             "group block w-full text-left",
-            "relative before:absolute before:-top-1 before:-right-1 before:-bottom-1.5 before:left-7 before:-z-1 before:rounded-lg before:transition-[background-color] before:ease-out hover:before:bg-accent-muted",
+            "relative before:absolute before:-top-1 before:-right-1 before:-bottom-1.5 before:left-7 before:-z-1 before:transition-[background-color] before:ease-out hover:before:bg-accent-muted",
             "data-disabled:before:content-none"
           )}
         >
           <div className="relative z-1 mb-1 flex items-center gap-3">
             <div
-              className={cn(
-                "flex size-6 shrink-0 items-center justify-center rounded-lg",
-                "bg-muted text-muted-foreground",
-                "border border-muted-foreground/15 ring-1 ring-edge ring-offset-1 ring-offset-background"
-              )}
+              className="flex size-6 shrink-0 items-center justify-center border-2 border-foreground bg-primary text-primary-foreground shadow-[2px_2px_0_0_var(--shadow-ink)]"
               aria-hidden
             >
               <ExperienceIcon className="size-4" icon={position.icon} />
             </div>
 
-            <h4 className="flex-1 font-medium text-balance">
+            <h4 className="flex-1 font-mono text-sm font-bold tracking-tight text-balance uppercase">
               {position.title}
             </h4>
 
@@ -61,7 +57,7 @@ export function ExperiencePositionItem({
             </div>
           </div>
 
-          <div className="flex items-center gap-2 pl-9 text-sm text-muted-foreground">
+          <div className="flex items-center gap-2 pl-9 font-mono text-xs tracking-wide text-muted-foreground uppercase">
             {position.employmentType && (
               <>
                 <dl>

@@ -8,7 +8,7 @@ function Panel({ className, ...props }: React.ComponentProps<"section">) {
     <section
       data-slot="panel"
       className={cn(
-        "screen-line-before screen-line-after border-x border-edge",
+        "screen-line-before screen-line-after border-x-2 border-edge bg-background",
         className
       )}
       {...props}
@@ -36,7 +36,10 @@ function PanelTitle({
   return (
     <Comp
       data-slot="panel-title"
-      className={cn("text-3xl font-semibold tracking-tight", className)}
+      className={cn(
+        "font-mono text-3xl font-black tracking-[-0.06em] uppercase",
+        className
+      )}
       {...props}
     />
   )
@@ -46,7 +49,7 @@ function PanelTitleSup({ className, ...props }: React.ComponentProps<"sup">) {
   return (
     <sup
       className={cn(
-        "-top-[0.75em] ml-1 text-sm font-medium text-muted-foreground tabular-nums select-none",
+        "-top-[1.1em] ml-2 inline-flex items-center border-2 border-foreground bg-primary px-1.5 py-0.5 font-mono text-[10px] leading-none font-bold text-primary-foreground tabular-nums select-none",
         className
       )}
       {...props}

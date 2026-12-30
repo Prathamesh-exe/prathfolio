@@ -13,18 +13,17 @@ export const EXPERIENCES: Experience[] = [
         },
         employmentType: "Full-time",
         icon: "code",
-        description: `- Wrote multiple ETL pipelines with query and throughput optimizations
-- Built a federated query engine from scratch that queries multiple databases, from RDBMS to time-series stores
-- Added an AI agent on top of the federated query engine
-- Wrote an MCP server exposing the engine and agent to LLM clients
+        description: `- Built an AI agent on top of a from-scratch federated query engine spanning RDBMS and time-series databases
+- Wrote an MCP server exposing the query engine and agent to LLM clients
+- Wrote ETL pipelines with query and throughput optimizations
 - Set up Docker-based deployment pipelines with Harbor as the container registry`,
         skills: [
-          "ETL",
+          "AI Agents",
+          "MCP",
           "Federated Query Engine",
           "RDBMS",
           "Time-Series Databases",
-          "AI Agents",
-          "MCP",
+          "ETL",
           "Docker",
           "Harbor",
           "CI/CD",

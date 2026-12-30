@@ -32,29 +32,25 @@ export function CertificationItem({
           width={32}
           height={32}
           quality={100}
-          className="mx-4 flex size-6 shrink-0 select-none dark:grayscale"
+          className="mx-4 flex size-6 shrink-0 border-2 border-foreground bg-card object-cover select-none dark:grayscale"
           unoptimized
           aria-hidden
         />
       ) : (
         <div
-          className={cn(
-            "mx-4 flex size-6 shrink-0 items-center justify-center rounded-lg select-none",
-            "border border-muted-foreground/15 ring-1 ring-edge ring-offset-1 ring-offset-background",
-            "bg-muted text-muted-foreground [&_svg]:size-4"
-          )}
+          className="mx-4 flex size-6 shrink-0 items-center justify-center border-2 border-foreground bg-primary text-primary-foreground shadow-[2px_2px_0_0_var(--shadow-ink)] select-none [&_svg]:size-4"
           aria-hidden
         >
           {getIcon(certification.issuerIconName) ?? <CircleCheckBigIcon />}
         </div>
       )}
 
-      <div className="flex-1 space-y-1 border-l border-dashed border-edge p-4 pr-2">
-        <h3 className="leading-snug font-medium text-balance underline-offset-4 group-hover:underline">
+      <div className="flex-1 space-y-1 border-l-2 border-edge p-4 pr-2">
+        <h3 className="font-mono text-sm leading-snug font-bold tracking-tight text-balance uppercase underline-offset-4 group-hover:underline">
           {certification.title}
         </h3>
 
-        <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted-foreground">
+        <div className="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-xs tracking-wide text-muted-foreground uppercase">
           <dl>
             <dt className="sr-only">Issued by</dt>
             <dd>
@@ -81,7 +77,7 @@ export function CertificationItem({
 
       {certification.credentialURL && (
         <ArrowUpRightIcon
-          className="size-4 text-muted-foreground transition-[rotate] duration-300 group-hover:rotate-45"
+          className="size-4 text-muted-foreground transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
           aria-hidden
         />
       )}

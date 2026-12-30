@@ -44,8 +44,8 @@ export function NavItem({
   return (
     <Link
       className={cn(
-        "font-mono text-sm font-medium text-muted-foreground transition-[color] hover:text-foreground",
-        active && "text-foreground"
+        "border-2 border-transparent px-2 py-1 font-mono text-xs font-bold tracking-wider text-muted-foreground uppercase transition-[color,background-color,border-color] hover:border-foreground hover:text-foreground",
+        active && "border-foreground bg-primary text-primary-foreground"
       )}
       {...props}
     />

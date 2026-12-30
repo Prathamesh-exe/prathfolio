@@ -24,11 +24,11 @@ export function ExperienceItem({ experience }: { experience: Experience }) {
               aria-hidden
             />
           ) : (
-            <span className="flex size-2 rounded-full bg-zinc-300 dark:bg-zinc-600" />
+            <span className="flex size-2 border border-foreground bg-primary" />
           )}
         </div>
 
-        <h3 className="text-lg leading-snug font-semibold">
+        <h3 className="font-mono text-lg leading-snug font-bold tracking-tight uppercase">
           {experience.companyWebsite ? (
             <a
               className="underline-offset-4 hover:underline"
@@ -45,14 +45,14 @@ export function ExperienceItem({ experience }: { experience: Experience }) {
 
         {experience.isCurrentEmployer && (
           <span className="relative flex items-center justify-center">
-            <span className="absolute inline-flex size-3 animate-ping rounded-full bg-info opacity-50" />
-            <span className="relative inline-flex size-2 rounded-full bg-info" />
+            <span className="absolute inline-flex size-3 animate-ping border border-foreground bg-primary opacity-50" />
+            <span className="relative inline-flex size-2 border border-foreground bg-primary" />
             <span className="sr-only">Current Employer</span>
           </span>
         )}
       </div>
 
-      <div className="relative space-y-4 before:absolute before:left-3 before:h-full before:w-px before:bg-border">
+      <div className="relative space-y-4 before:absolute before:left-3 before:h-full before:w-0.5 before:bg-border">
         {experience.positions.map((position) => (
           <React.Fragment key={position.id}>
             <ExperiencePositionItem position={position} />

@@ -7,9 +7,9 @@ const content = `# ${SITE_INFO.name}
 
 > ${SITE_INFO.description}
 
-- [About](${SITE_INFO.url}/about.md): A quick intro to me, my tech stack, and how to connect.
-- [Experience](${SITE_INFO.url}/experience.md): Highlights from my career and key roles I've taken on.
-- [Projects](${SITE_INFO.url}/projects.md): Selected projects that show my skills and creativity.
+- [About](${SITE_INFO.url}/about.md): A quick intro to my AI engineering work, stack, and how to connect.
+- [Experience](${SITE_INFO.url}/experience.md): Highlights from my AI and software engineering roles.
+- [Projects](${SITE_INFO.url}/projects.md): Selected AI agent, systems, and full-stack projects.
 - [Awards](${SITE_INFO.url}/awards.md): My key awards and honors.
 - [Certifications](${SITE_INFO.url}/certifications.md): Certifications and credentials I've earned.
 

@@ -9,9 +9,9 @@ import { Icons } from "./icons"
 export function SiteFooter() {
   return (
     <footer className="max-w-screen overflow-x-hidden px-2">
-      <div className="screen-line-before mx-auto border-x border-edge pt-4 md:max-w-3xl">
+      <div className="screen-line-before mx-auto border-x-2 border-edge bg-background pt-4 md:max-w-3xl">
         <p className="mb-1 px-4 text-center font-mono text-sm text-balance text-muted-foreground">
-          Inspired by tailwindcss.com & ui.shadcn.com
+          AI engineer building agentic systems and developer tools.
         </p>
 
         <p className="mb-4 px-4 text-center font-mono text-sm text-balance text-muted-foreground">
@@ -48,7 +48,7 @@ export function SiteFooter() {
         </div>
 
         <div className="screen-line-before screen-line-after flex w-full before:z-1 after:z-1">
-          <div className="mx-auto flex items-center justify-center gap-3 border-x border-edge bg-background px-4">
+          <div className="mx-auto flex items-center justify-center gap-3 border-x-2 border-edge bg-background px-4">
             <Link
               className="flex font-mono text-xs font-medium text-muted-foreground transition-[color] hover:text-foreground max-sm:hidden"
               href="/sponsors"

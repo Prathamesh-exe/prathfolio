@@ -42,27 +42,27 @@ export function ProjectItem({
               width={32}
               height={32}
               quality={100}
-              className="mx-4 flex size-6 shrink-0 select-none dark:grayscale"
+              className="mx-4 flex size-6 shrink-0 border-2 border-foreground bg-card object-cover select-none dark:grayscale"
               unoptimized
               aria-hidden="true"
             />
           ) : (
             <div
-              className="mx-4 flex size-6 shrink-0 items-center justify-center rounded-lg border border-muted-foreground/15 bg-muted text-muted-foreground ring-1 ring-edge ring-offset-1 ring-offset-background select-none"
+              className="mx-4 flex size-6 shrink-0 items-center justify-center border-2 border-foreground bg-primary text-primary-foreground shadow-[2px_2px_0_0_var(--shadow-ink)] select-none"
               aria-hidden="true"
             >
               <BoxIcon className="size-4" />
             </div>
           )}
 
-          <div className="flex-1 border-l border-dashed border-edge">
+          <div className="flex-1 border-l-2 border-edge">
             <CollapsibleTrigger className="flex w-full items-center gap-2 p-4 pr-2 text-left">
               <div className="flex-1">
-                <h3 className="mb-1 leading-snug font-medium text-balance">
+                <h3 className="mb-1 font-mono text-base leading-snug font-bold tracking-tight text-balance uppercase">
                   {project.title}
                 </h3>
 
-                <dl className="text-sm text-muted-foreground">
+                <dl className="font-mono text-xs text-muted-foreground uppercase">
                   <dt className="sr-only">Period</dt>
                   <dd className="flex items-center gap-0.5">
                     <span>{start}</span>
@@ -89,7 +89,7 @@ export function ProjectItem({
               <Tooltip>
                 <TooltipTrigger asChild>
                   <a
-                    className="relative flex size-6 shrink-0 items-center justify-center text-muted-foreground after:absolute after:-inset-2 hover:text-foreground"
+                    className="relative flex size-6 shrink-0 items-center justify-center border-2 border-transparent text-muted-foreground after:absolute after:-inset-2 hover:border-foreground hover:bg-primary hover:text-primary-foreground"
                     href={addQueryParams(project.link, UTM_PARAMS)}
                     target="_blank"
                     rel="noopener"
@@ -115,7 +115,7 @@ export function ProjectItem({
         </div>
 
         <CollapsibleContent className="group overflow-hidden duration-300 data-[state=closed]:animate-collapsible-up data-[state=open]:animate-collapsible-down">
-          <div className="border-t border-edge">
+          <div className="border-t-2 border-edge">
             <div className="space-y-4 p-4 duration-300 group-data-[state=closed]:animate-fade-out group-data-[state=open]:animate-fade-in">
               {project.description && (
                 <ProseMono>

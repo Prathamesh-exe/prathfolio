@@ -39,6 +39,7 @@ export function ThemeToggle() {
       <TooltipTrigger
         render={
           <Button
+            className="border-foreground bg-background shadow-[2px_2px_0_0_var(--shadow-ink)] hover:border-foreground hover:bg-primary hover:text-primary-foreground"
             variant="ghost"
             size="icon"
             onClick={switchTheme}

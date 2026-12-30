@@ -16,9 +16,8 @@ const Toaster = ({ ...props }: ToasterProps) => {
       toastOptions={{
         classNames: {
           toast: cn(
-            "group-[.toaster]:border-none! group-[.toaster]:shadow-md!",
-            "group-[.toaster]:backdrop-blur-md supports-backdrop-filter:group-[.toaster]:bg-popover/90!",
-            "group-[.toaster]:ring-1! group-[.toaster]:ring-black/10! dark:group-[.toaster]:ring-white/15!"
+            "group-[.toaster]:border-2! group-[.toaster]:border-foreground! group-[.toaster]:bg-popover! group-[.toaster]:font-mono! group-[.toaster]:text-xs! group-[.toaster]:text-popover-foreground!",
+            "group-[.toaster]:shadow-[4px_4px_0_0_var(--shadow-ink)]!"
           ),
         },
       }}
@@ -27,7 +26,7 @@ const Toaster = ({ ...props }: ToasterProps) => {
           "--normal-bg": "var(--cd-popover)",
           "--normal-text": "var(--cd-popover-foreground)",
           "--normal-border": "var(--cd-border)",
-          "--border-radius": "var(--radius-xl)",
+          "--border-radius": "0px",
         } as React.CSSProperties
       }
       {...props}

@@ -19,8 +19,8 @@ export function IntroItemIcon({
   return (
     <div
       className={cn(
-        "flex size-6 shrink-0 items-center justify-center rounded-lg border border-muted-foreground/15 bg-muted ring-1 ring-edge ring-offset-1 ring-offset-background",
-        "[&_svg]:pointer-events-none [&_svg]:text-muted-foreground [&_svg:not([class*='size-'])]:size-4",
+        "flex size-6 shrink-0 items-center justify-center border-2 border-foreground bg-primary text-primary-foreground shadow-[2px_2px_0_0_var(--shadow-ink)]",
+        "[&_svg]:pointer-events-none [&_svg]:text-primary-foreground [&_svg:not([class*='size-'])]:size-4",
         className
       )}
       aria-hidden="true"
@@ -42,7 +42,10 @@ export function IntroItemLink({
 }: React.ComponentProps<"a">) {
   return (
     <a
-      className={cn("underline-offset-4 hover:underline", className)}
+      className={cn(
+        "font-semibold underline-offset-4 hover:underline",
+        className
+      )}
       target="_blank"
       rel="noopener noreferrer"
       {...props}

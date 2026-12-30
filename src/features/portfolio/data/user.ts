@@ -7,19 +7,18 @@ export const USER = {
   username: "prathamesh",
   gender: "male",
   pronouns: "he/him",
-  bio: "Creating with code. Small details matter.",
+  bio: "AI engineer building reliable agent systems, developer tools, and thoughtful interfaces.",
   flipSentences: [
-    "Full Stack Developer | AI Enthusiast",
-    "Building with Java, Python & FastAPI",
-    "Crafting AI-Powered Solutions",
-    "Node.js & Next.js Developer",
-    "Data Science & Machine Learning",
-    "Svelte | React | Modern Web",
+    "AI Engineer | Agentic Systems",
+    "Building Pico — a terminal coding agent",
+    "LLM Tooling · MCP · RAG · Evals",
+    "Python · FastAPI · TypeScript",
+    "Observability for AI Systems",
   ],
   address: "Pune, Maharashtra, India",
   email: "cHJhdGhhbWVzaG1lZGFnZTdAZ21haWwuY29t", // base64 encoded
   website: "https://prathameshtech.in",
-  jobTitle: "Full Stack Developer | AI Engineer",
+  jobTitle: "AI Engineer",
   jobs: [
     {
       title: "Jr. Software Engineer",
@@ -28,21 +27,24 @@ export const USER = {
     },
   ],
   about: `
-- **Full Stack Developer** passionate about building modern web applications.
-- Skilled in **Java**, **Python**, **Node.js**, **FastAPI**, and **Next.js**.
-- Experience with **AI/GenAI**: Working with **LLMs**, **Transformers**, **RAG**, **Agentic AI**, and **MCP**.
-- Building scalable applications with **databases** (MySQL, MongoDB, PostgreSQL, VictoriaMetrics) and **message queues** (Kafka).
-- Always learning and exploring new technologies in **AI**, **Data Science**, and **Full Stack Development**.
+- **AI Engineer** focused on agentic systems, developer tooling, and reliable LLM-powered products.
+- Building **[Pico](https://github.com/Prathamesh-exe/pico)**, a model-agnostic terminal coding agent with tool discovery, approval-gated shell execution, persistent sessions, and Langfuse telemetry.
+- Hands-on with **MCP**, **RAG**, **tool calling**, **model routing**, **agent evaluation**, and **observability**.
+- Comfortable across the stack: **Python**, **FastAPI**, **TypeScript**, **Next.js**, **Docker**, **PostgreSQL**, **Kafka**, and **VictoriaMetrics**.
+- I care about **evals, clear interfaces, and systems that behave predictably** when the model is wrong.
 `,
   avatar: "/profile.jpg",
   ogImage: "/og-image.png", // TODO: Create your OG image
   timeZone: "Asia/Kolkata",
   keywords: [
-    "prathamesh",
     "prathamesh medage",
-    "medage",
-    "developer",
-    "full stack",
+    "ai engineer",
+    "ai agents",
+    "llm",
+    "mcp",
+    "developer tools",
+    "pico",
+    "terminal-bench",
   ],
   dateCreated: "2023-10-20", // YYYY-MM-DD
 } satisfies User

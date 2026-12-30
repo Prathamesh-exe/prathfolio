@@ -20,7 +20,7 @@ export function SocialLinkItem({ icon, title, subtitle, href }: SocialLink) {
     >
       <div className="relative size-12 shrink-0">
         <Image
-          className="rounded-xl select-none corner-squircle supports-corner-shape:rounded-[50%]"
+          className="border-2 border-foreground bg-card object-cover shadow-[3px_3px_0_0_var(--shadow-ink)] select-none"
           src={icon}
           alt={title}
           width={48}
@@ -28,20 +28,19 @@ export function SocialLinkItem({ icon, title, subtitle, href }: SocialLink) {
           quality={100}
           unoptimized
         />
-        <div className="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-black/10 corner-squircle ring-inset dark:ring-white/15 supports-corner-shape:rounded-[50%]" />
       </div>
 
       <div className="flex-1">
-        <h3 className="flex items-center font-medium underline-offset-4 group-hover:underline">
+        <h3 className="flex items-center font-mono text-sm font-bold tracking-tight uppercase underline-offset-4 group-hover:underline">
           {title}
         </h3>
 
         {subtitle && (
-          <p className="text-sm text-muted-foreground">{subtitle}</p>
+          <p className="font-mono text-xs text-muted-foreground">{subtitle}</p>
         )}
       </div>
 
-      <ArrowUpRightIcon className="size-4 text-muted-foreground transition-[rotate] duration-300 group-hover:rotate-45" />
+      <ArrowUpRightIcon className="size-4 text-muted-foreground transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
     </a>
   )
 }

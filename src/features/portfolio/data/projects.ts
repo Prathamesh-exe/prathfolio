@@ -11,15 +11,17 @@ export const PROJECTS: Project[] = [
     skills: [
       "Python",
       "AI Agents",
-      "LLM Tool Calling",
-      "Terminal UI",
+      "Tool Calling",
+      "Model Runtime",
       "Langfuse",
+      "Terminal-Bench",
       "Docker",
+      "JSONL Sessions",
     ],
-    description: `- Built a model-agnostic terminal coding agent with interactive REPL and one-shot modes
-- Implemented workspace-safe file tools, approval-gated shell execution, read-only Plan mode, progressive tool discovery, persistent sessions, branching, and compaction
-- Added multi-provider BYOK credential management and optional Langfuse end-to-end telemetry
-- Benchmarked on the full 89-task Terminal-Bench 2.0 suite`,
+    description: `- Built a model-agnostic terminal coding agent in Python with one-shot and interactive REPL modes
+- Designed a tool pipeline with schema validation, approval gates, read-only Plan mode, parallel scheduling, cancellation, and workspace-safe file and shell tools
+- Added progressive tool discovery, persistent JSONL session trees, branching, checkpoint compaction, multi-provider BYOK credentials, and optional Langfuse end-to-end telemetry
+- Ran the full 89-task Terminal-Bench 2.0 suite with DeepSeek V4.1 Flash at concurrency 2: 55/89 passed (61.8%)`,
     isExpanded: true,
   },
   {
