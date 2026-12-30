@@ -2,6 +2,27 @@ import type { Project } from "../types/projects"
 
 export const PROJECTS: Project[] = [
   {
+    id: "pico",
+    title: "Pico — Terminal Coding Agent",
+    period: {
+      start: "12.2026",
+    },
+    link: "https://github.com/Prathamesh-exe/pico",
+    skills: [
+      "Python",
+      "AI Agents",
+      "LLM Tool Calling",
+      "Terminal UI",
+      "Langfuse",
+      "Docker",
+    ],
+    description: `- Built a model-agnostic terminal coding agent with interactive REPL and one-shot modes
+- Implemented workspace-safe file tools, approval-gated shell execution, read-only Plan mode, progressive tool discovery, persistent sessions, branching, and compaction
+- Added multi-provider BYOK credential management and optional Langfuse end-to-end telemetry
+- Benchmarked on the full 89-task Terminal-Bench 2.0 suite`,
+    isExpanded: true,
+  },
+  {
     id: "custom-language-interpreter",
     title: "Custom Language & Interpreter",
     period: {
