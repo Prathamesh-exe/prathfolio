@@ -138,7 +138,6 @@
   --accent-fill: #ff6a2b;
   --accent-fill-foreground: #1c0d06;
   --accent-text: #b8420c;
-  --tech-icon-color: #3d2519;
 
   --background: var(--page-background);
   --foreground: var(--heading);
@@ -192,7 +191,6 @@
   --site-header-bg: var(--content-background);
   --site-header-outer-bg: transparent;
   --banner-filter: sepia(0.45) contrast(1.05);
-  --tech-icon-filter: url(#warm-tech-icon-tint);
   --arrow-color: var(--accent-text);
   --arrow-on-tile-color: var(--accent-text);
   --separator-color: var(--accent-text);
@@ -257,7 +255,6 @@
   --site-header-bg: var(--background);
   --site-header-outer-bg: var(--background);
   --banner-filter: sepia(0.45) contrast(1.05);
-  --tech-icon-filter: grayscale(1);
   --heading: var(--foreground);
   --body-text: var(--foreground);
   --arrow-color: var(--muted-foreground);
@@ -461,15 +458,6 @@
 
   .banner-video {
     filter: var(--banner-filter);
-  }
-
-  .tech-icon {
-    filter: var(--tech-icon-filter);
-    transition: filter 200ms ease;
-  }
-
-  .dark .tech-icon:hover {
-    filter: none;
   }
 }
 

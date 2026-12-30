@@ -71,7 +71,7 @@ function TechIcon({ tech }: { tech: Tech }) {
               alt={`${tech.title} light icon`}
               width={40}
               height={40}
-              className="tech-icon hidden [html.light_&]:block"
+              className="hidden [html.light_&]:block"
               unoptimized
             />
             <Image
@@ -79,7 +79,7 @@ function TechIcon({ tech }: { tech: Tech }) {
               alt={`${tech.title} dark icon`}
               width={40}
               height={40}
-              className="tech-icon hidden [html.dark_&]:block"
+              className="hidden [html.dark_&]:block"
               unoptimized
             />
           </>
@@ -89,7 +89,6 @@ function TechIcon({ tech }: { tech: Tech }) {
             alt={`${tech.title} icon`}
             width={40}
             height={40}
-            className="tech-icon"
             unoptimized
           />
         )}

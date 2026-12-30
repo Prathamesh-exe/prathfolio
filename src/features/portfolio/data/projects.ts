@@ -22,7 +22,6 @@ export const PROJECTS: Project[] = [
 - Designed a tool pipeline with schema validation, approval gates, read-only Plan mode, parallel scheduling, cancellation, and workspace-safe file and shell tools
 - Added progressive tool discovery, persistent JSONL session trees, branching, checkpoint compaction, multi-provider BYOK credentials, and optional Langfuse end-to-end telemetry
 - Ran the full 89-task Terminal-Bench 2.0 suite with DeepSeek V4.1 Flash at concurrency 2: 55/89 passed (61.8%)`,
-    isExpanded: true,
   },
   {
     id: "custom-language-interpreter",
@@ -46,7 +45,6 @@ export const PROJECTS: Project[] = [
 - Implemented the full pipeline: scanner, recursive-descent parser, AST, resolver for static scope analysis, and interpreter
 - Supports closures, classes, inheritance, control flow and runtime error reporting
 - Executes programs by walking the AST instead of compiling to bytecode, with a REPL and file runner`,
-    isExpanded: true,
   },
   {
     id: "proxy-server",
@@ -69,7 +67,6 @@ export const PROJECTS: Project[] = [
     description: `- Built multithreaded HTTP proxy server in Java to handle concurrent client requests
 - Implemented LRU cache using HashMap and LinkedList for fast page retrieval
 - Utilized thread pools and semaphores for controlled concurrency and efficient resource management`,
-    isExpanded: true,
   },
   {
     id: "bi-dashboard",
@@ -91,6 +88,5 @@ export const PROJECTS: Project[] = [
 - Implemented WebSockets for real-time data updates and responsive dashboards
 - Developed data processing backend with Node.js
 - Created interactive visualizations using Apache ECharts`,
-    isExpanded: true,
   },
 ]
