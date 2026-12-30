@@ -5,7 +5,7 @@ import { VerifiedIcon } from "./verified-icon"
 
 export function ProfileHeader() {
   return (
-    <div className="screen-line-after relative flex flex-col items-start gap-2 border-x-2 border-edge px-4 pb-5 sm:flex-row sm:items-end sm:gap-4">
+    <div className="relative flex flex-col items-start gap-2 border-x-2 border-b-2 border-edge px-4 pb-5 sm:flex-row sm:items-end sm:gap-4">
       <div className="relative z-10 -mt-16 size-32 shrink-0 overflow-hidden border-2 border-foreground bg-background shadow-[4px_4px_0_0_var(--shadow-ink)] sm:-mt-20 sm:size-40">
         <img
           className="size-full object-cover object-top contrast-125 grayscale select-none"

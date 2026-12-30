@@ -10,10 +10,8 @@ export const USER = {
   bio: "AI engineer building reliable agent systems, developer tools, and thoughtful interfaces.",
   flipSentences: [
     "AI Engineer | Agentic Systems",
-    "Building Pico — a terminal coding agent",
     "LLM Tooling · MCP · RAG · Evals",
     "Python · FastAPI · TypeScript",
-    "Observability for AI Systems",
   ],
   address: "Pune, Maharashtra, India",
   email: "cHJhdGhhbWVzaG1lZGFnZTdAZ21haWwuY29t", // base64 encoded

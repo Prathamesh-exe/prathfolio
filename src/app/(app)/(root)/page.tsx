@@ -10,7 +10,6 @@ import { Projects } from "@/features/portfolio/components/projects"
 import { SocialLinks } from "@/features/portfolio/components/social-links"
 import { TechStack } from "@/features/portfolio/components/tech-stack"
 import { USER } from "@/features/portfolio/data/user"
-import { cn } from "@/lib/utils"
 
 export default function Page() {
   return (
@@ -33,51 +32,19 @@ export default function Page() {
         }}
       />
 
-      <div className="mx-auto md:max-w-3xl *:[[id]]:scroll-mt-22">
+      <div className="mx-auto pb-8 md:max-w-3xl *:[[id]]:scroll-mt-22">
         <ProfileCover />
         <ProfileHeader />
-        <Separator />
-
         <Overview />
-        <Separator />
-
         <SocialLinks />
-        <Separator />
-
         <About />
-        <Separator />
-
         <TechStack />
-        <Separator />
-
         <GitHubContributions />
-        <Separator />
-
         <Experiences />
-        <Separator />
-
         <Projects />
-        <Separator />
-
         <Certifications />
-        <Separator />
-
         <ContactMe />
-        <Separator />
       </div>
     </>
-  )
-}
-
-function Separator({ className }: { className?: string }) {
-  return (
-    <div
-      className={cn(
-        "relative flex h-8 w-full border-x-2 border-edge",
-        "before:absolute before:-left-[100vw] before:-z-1 before:h-8 before:w-[200vw]",
-        "before:bg-[repeating-linear-gradient(315deg,var(--pattern-foreground)_0,var(--pattern-foreground)_1px,transparent_0,transparent_50%)] before:bg-size-[10px_10px] before:[--pattern-foreground:var(--color-edge)]/56",
-        className
-      )}
-    />
   )
 }

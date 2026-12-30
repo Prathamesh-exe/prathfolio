@@ -7,10 +7,7 @@ function Panel({ className, ...props }: React.ComponentProps<"section">) {
   return (
     <section
       data-slot="panel"
-      className={cn(
-        "screen-line-before screen-line-after border-x-2 border-edge bg-background",
-        className
-      )}
+      className={cn("relative border-x-2 border-b-2 border-edge", className)}
       {...props}
     />
   )
@@ -20,7 +17,10 @@ function PanelHeader({ className, ...props }: React.ComponentProps<"header">) {
   return (
     <header
       data-slot="panel-header"
-      className={cn("screen-line-after px-4", className)}
+      className={cn(
+        "relative border-b-2 border-edge px-4 after:absolute after:bottom-[-2px] after:left-4 after:h-[2px] after:w-12 after:bg-primary",
+        className
+      )}
       {...props}
     />
   )

@@ -172,6 +172,9 @@
 
   --shadow-popover: 4px 4px 0 0 #0a0a0a;
   --shadow-ink: #0a0a0a;
+
+  --grid-minor: rgba(10, 10, 10, 0.055);
+  --grid-major: rgba(10, 10, 10, 0.11);
 }
 
 .dark {
@@ -219,6 +222,9 @@
 
   --shadow-popover: 4px 4px 0 0 #f4f0e6;
   --shadow-ink: #f4f0e6;
+
+  --grid-minor: rgba(244, 240, 230, 0.06);
+  --grid-major: rgba(244, 240, 230, 0.12);
 }
 
 @layer base {
@@ -243,6 +249,17 @@
     @apply bg-background font-sans text-foreground antialiased;
     font-synthesis-weight: none;
     text-rendering: optimizeLegibility;
+    background-image:
+      linear-gradient(to right, var(--grid-minor) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-minor) 1px, transparent 1px),
+      linear-gradient(to right, var(--grid-major) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-major) 1px, transparent 1px);
+    background-size:
+      24px 24px,
+      24px 24px,
+      96px 96px,
+      96px 96px;
+    background-attachment: fixed;
   }
 
   /* Hard-edged scrollbar */
