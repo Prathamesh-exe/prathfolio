@@ -60,7 +60,7 @@ export function CertificationItem({
           </dl>
 
           <Separator
-            className="data-[orientation=vertical]:h-4"
+            className="bg-[var(--separator-color)] data-[orientation=vertical]:h-4"
             orientation="vertical"
           />
 
@@ -77,7 +77,7 @@ export function CertificationItem({
 
       {certification.credentialURL && (
         <ArrowUpRightIcon
-          className="size-4 text-muted-foreground transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+          className="size-4 text-[var(--arrow-color)] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
           aria-hidden
         />
       )}

@@ -80,7 +80,7 @@ export function ContactForm() {
               </span>
               <a
                 href="mailto:prathameshmedage7@gmail.com"
-                className="font-mono text-sm text-foreground underline decoration-muted-foreground underline-offset-4 transition-colors hover:text-primary hover:decoration-primary"
+                className="font-mono text-sm text-foreground underline decoration-muted-foreground underline-offset-4 transition-colors hover:text-[var(--hover-accent)] hover:decoration-[var(--hover-accent)]"
               >
                 prathameshmedage7@gmail.com
               </a>

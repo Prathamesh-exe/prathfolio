@@ -50,7 +50,7 @@ export function ExperiencePositionItem({
             </h4>
 
             <div
-              className="shrink-0 text-muted-foreground group-disabled:hidden [&_svg]:size-4"
+              className="shrink-0 text-[var(--arrow-color)] group-disabled:hidden [&_svg]:size-4"
               aria-hidden
             >
               <CollapsibleChevronsIcon />
@@ -66,7 +66,7 @@ export function ExperiencePositionItem({
                 </dl>
 
                 <Separator
-                  className="data-[orientation=vertical]:h-4"
+                  className="bg-[var(--separator-color)] data-[orientation=vertical]:h-4"
                   orientation="vertical"
                 />
               </>

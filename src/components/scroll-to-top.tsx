@@ -40,7 +40,7 @@ export function ScrollToTop({
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
       {...props}
     >
-      <ArrowUpIcon className="size-5" />
+      <ArrowUpIcon className="size-5 text-[var(--arrow-on-tile-color)]" />
       <span className="sr-only">Scroll to top</span>
     </Button>
   )

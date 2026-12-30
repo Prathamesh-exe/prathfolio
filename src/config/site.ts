@@ -10,7 +10,7 @@ export const SITE_INFO = {
 }
 
 export const META_THEME_COLORS = {
-  light: "#f2ece0",
+  light: "#f4e9dc",
   dark: "#0e0c0b",
 }
 

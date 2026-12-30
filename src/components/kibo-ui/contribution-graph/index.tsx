@@ -75,11 +75,11 @@ const DEFAULT_LABELS: Labels = {
 }
 
 const THEME = cn(
-  'data-[level="0"]:fill-[#dcd2c2] dark:data-[level="0"]:fill-[#241f1b]',
-  'data-[level="1"]:fill-[#efd2cc] dark:data-[level="1"]:fill-[#3a211d]',
-  'data-[level="2"]:fill-[#dc9b92] dark:data-[level="2"]:fill-[#5e2d26]',
-  'data-[level="3"]:fill-[#c86559] dark:data-[level="3"]:fill-[#8f3a30]',
-  'data-[level="4"]:fill-[#8f2a22] dark:data-[level="4"]:fill-[#d25b4e]'
+  'data-[level="0"]:fill-[#e8d7c4] dark:data-[level="0"]:fill-[#241f1b]',
+  'data-[level="1"]:fill-[#ffd8bf] dark:data-[level="1"]:fill-[#3a211d]',
+  'data-[level="2"]:fill-[#ffb287] dark:data-[level="2"]:fill-[#5e2d26]',
+  'data-[level="3"]:fill-[#ff8a4f] dark:data-[level="3"]:fill-[#8f3a30]',
+  'data-[level="4"]:fill-[#b8420c] dark:data-[level="4"]:fill-[#d25b4e]'
 )
 
 type ContributionGraphContextType = {

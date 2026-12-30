@@ -40,7 +40,7 @@ export function SocialLinkItem({ icon, title, subtitle, href }: SocialLink) {
         )}
       </div>
 
-      <ArrowUpRightIcon className="size-4 text-muted-foreground transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+      <ArrowUpRightIcon className="size-4 text-[var(--arrow-color)] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
     </a>
   )
 }

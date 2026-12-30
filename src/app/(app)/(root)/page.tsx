@@ -32,7 +32,7 @@ export default function Page() {
         }}
       />
 
-      <div className="mx-auto pb-8 md:max-w-3xl *:[[id]]:scroll-mt-22">
+      <div className="content-surface mx-auto pb-8 md:max-w-3xl *:[[id]]:scroll-mt-22">
         <ProfileCover />
         <ProfileHeader />
         <Overview />

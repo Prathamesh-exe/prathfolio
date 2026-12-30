@@ -89,7 +89,7 @@ export function ProjectItem({
               <Tooltip>
                 <TooltipTrigger asChild>
                   <a
-                    className="relative flex size-6 shrink-0 items-center justify-center border-2 border-transparent text-muted-foreground after:absolute after:-inset-2 hover:border-foreground hover:bg-primary hover:text-primary-foreground"
+                    className="relative flex size-6 shrink-0 items-center justify-center border-2 border-transparent text-[var(--arrow-color)] after:absolute after:-inset-2 hover:border-foreground hover:bg-primary hover:text-primary-foreground"
                     href={addQueryParams(project.link, UTM_PARAMS)}
                     target="_blank"
                     rel="noopener"
@@ -105,7 +105,7 @@ export function ProjectItem({
               </Tooltip>
 
               <div
-                className="shrink-0 text-muted-foreground [&_svg]:size-4"
+                className="shrink-0 text-[var(--arrow-color)] [&_svg]:size-4"
                 aria-hidden
               >
                 <CollapsibleChevronsIcon />

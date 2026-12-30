@@ -1,6 +1,5 @@
 import dynamic from "next/dynamic"
 
-import { SamuraiBackdrop } from "@/components/samurai-backdrop"
 import { SiteHeader } from "@/components/site-header"
 
 const ScrollToTop = dynamic(() =>
@@ -10,11 +9,22 @@ const ScrollToTop = dynamic(() =>
 export default function AppLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <SamuraiBackdrop />
+      <svg
+        aria-hidden="true"
+        className="pointer-events-none fixed h-0 w-0 overflow-hidden"
+      >
+        <defs>
+          <filter id="warm-tech-icon-tint" colorInterpolationFilters="sRGB">
+            <feFlood
+              result="color"
+              style={{ floodColor: "var(--tech-icon-color)" }}
+            />
+            <feComposite in="color" in2="SourceAlpha" operator="in" />
+          </filter>
+        </defs>
+      </svg>
       <SiteHeader />
-      <main className="relative z-10 max-w-screen overflow-x-hidden px-2">
-        {children}
-      </main>
+      <main className="max-w-screen overflow-x-hidden px-2">{children}</main>
       <ScrollToTop />
     </>
   )

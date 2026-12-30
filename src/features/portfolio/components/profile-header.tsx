@@ -8,7 +8,7 @@ export function ProfileHeader() {
     <div className="relative flex flex-col items-start gap-2 border-x-2 border-b-2 border-edge px-4 pb-5 sm:flex-row sm:items-end sm:gap-4">
       <div className="relative z-10 -mt-16 size-32 shrink-0 overflow-hidden border-2 border-foreground bg-background shadow-[4px_4px_0_0_var(--shadow-ink)] sm:-mt-20 sm:size-40">
         <img
-          className="size-full object-cover object-top contrast-125 grayscale select-none"
+          className="size-full object-cover object-top select-none"
           alt={`${USER.displayName}'s avatar`}
           src={USER.avatar}
           fetchPriority="high"
