@@ -256,7 +256,7 @@
   --content-column-shadow: none;
   --site-header-bg: var(--background);
   --site-header-outer-bg: var(--background);
-  --banner-filter: grayscale(1) contrast(1.25);
+  --banner-filter: sepia(0.45) contrast(1.05);
   --tech-icon-filter: grayscale(1);
   --heading: var(--foreground);
   --body-text: var(--foreground);
