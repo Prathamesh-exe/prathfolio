@@ -10,8 +10,8 @@ export const SITE_INFO = {
 }
 
 export const META_THEME_COLORS = {
-  light: "#f2eee4",
-  dark: "#0b0b0a",
+  light: "#f2ece0",
+  dark: "#0e0c0b",
 }
 
 export const GA_MEASUREMENT_ID = "G-KD66936BDC"

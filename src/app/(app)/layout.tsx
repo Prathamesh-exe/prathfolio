@@ -1,5 +1,6 @@
 import dynamic from "next/dynamic"
 
+import { SamuraiBackdrop } from "@/components/samurai-backdrop"
 import { SiteHeader } from "@/components/site-header"
 
 const ScrollToTop = dynamic(() =>
@@ -9,8 +10,11 @@ const ScrollToTop = dynamic(() =>
 export default function AppLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
+      <SamuraiBackdrop />
       <SiteHeader />
-      <main className="max-w-screen overflow-x-hidden px-2">{children}</main>
+      <main className="relative z-10 max-w-screen overflow-x-hidden px-2">
+        {children}
+      </main>
       <ScrollToTop />
     </>
   )

@@ -33,7 +33,7 @@ export function ContactMe() {
               <a
                 href={`mailto:${email}`}
                 onClick={handleEmailClick}
-                className="font-mono text-sm font-semibold text-foreground underline decoration-2 underline-offset-4 transition-colors hover:bg-primary"
+                className="font-mono text-sm font-semibold text-foreground underline decoration-2 underline-offset-4 transition-colors hover:bg-primary hover:text-primary-foreground"
               >
                 {email}
               </a>
